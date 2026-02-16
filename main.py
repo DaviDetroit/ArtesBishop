@@ -6,6 +6,8 @@ import datetime
 import random 
 from discord import app_commands
 from discord.ext import commands, tasks
+from dotenv import load_dotenv
+
 
 intents = discord.Intents.default()
 intents.message_content = True
@@ -24,6 +26,7 @@ logging.basicConfig(
     datefmt='%Y-%m-%d %H:%M:%S' 
 )
 #Env Token Bot
+load_dotenv()
 TOKEN_BOT=os.getenv("TOKEN")
  
 ID_CANAL=1380564680552091789
